@@ -18,7 +18,8 @@ export class RegisterUserController {
         return reply.status(200).send({
             message: "Usuário cadastrado com sucesso",
             accessToken,
-            user
+            expiresIn: "15m",
+            user,
         })
     }
 }
